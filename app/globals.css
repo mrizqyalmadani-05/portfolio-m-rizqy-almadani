@@ -163,7 +163,7 @@
   .hero-link { margin-top: 20px; }
   .hero-side { min-height: 260px; }
   .hero-side-index { top: 16px; right: 24px; }
-  .hero-side-note { right: 24px; bottom: 48px; }
+  .hero-side-note { display: none; }
   .hero-monogram { font-size: min(66vw, 285px); }
   .hero-orbit { width: 250px; height: 250px; }
   .hero-bottom { right: 19px; bottom: 16px; left: 19px; font-size: 8px; }

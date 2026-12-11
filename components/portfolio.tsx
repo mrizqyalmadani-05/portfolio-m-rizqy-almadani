@@ -2,7 +2,7 @@
 
 import Image from 'next/image'
 import { useState } from 'react'
-import { ArrowDown, ArrowDownRight, ArrowUpRight, Check, Copy, Github, Instagram, Linkedin, Menu, X } from 'lucide-react'
+import { ArrowDown, ArrowDownRight, ArrowUpRight, Check, Copy, Code2, Menu, X } from 'lucide-react'
 
 const projects = [
   { title: 'Pagi Studio', type: 'Branding', year: '2025', image: '/portfolio-aurora.png', className: 'project-image-blue', description: 'Identitas baru untuk ritual kopi yang terasa akrab.' },
@@ -97,7 +97,7 @@ export function Portfolio() {
         <div className="contact-panel"><div className="contact-topline"><span>ADA IDE MENARIK?</span><span>01 — 03</span></div><h2>Mari buat sesuatu<br /><span>yang berarti.</span></h2><p>Sedang mencari partner untuk proyek berikutnya? Ceritakan idemu, saya ingin mendengarnya.</p><div className="contact-actions"><a className="contact-cta" href="mailto:halo@naraputri.design">Mulai percakapan <ArrowUpRight size={18} /></a><button aria-live="polite" className="copy-email" onClick={copyEmail} type="button">{copied ? <Check size={16} /> : <Copy size={16} />}{copied ? 'Email tersalin' : 'Salin email'}</button></div></div>
       </section>
 
-      <footer className="site-footer mx-auto flex max-w-7xl flex-col gap-5 px-5 py-7 sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-12"><a className="brand-mark flex items-center gap-2" href="#home"><span className="brand-symbol">n.</span><span className="text-sm font-semibold">Nara Putri</span></a><p>© 2025 Nara Putri. Dibuat dengan rasa ingin tahu.</p><div className="social-links"><a aria-label="Instagram Nara Putri" href="https://instagram.com" rel="noreferrer" target="_blank"><Instagram size={17} /></a><a aria-label="LinkedIn Nara Putri" href="https://linkedin.com" rel="noreferrer" target="_blank"><Linkedin size={17} /></a><a aria-label="GitHub Nara Putri" href="https://github.com" rel="noreferrer" target="_blank"><Github size={17} /></a></div></footer>
+      <footer className="site-footer mx-auto flex max-w-7xl flex-col gap-5 px-5 py-7 sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-12"><a className="brand-mark flex items-center gap-2" href="#home"><span className="brand-symbol">n.</span><span className="text-sm font-semibold">Nara Putri</span></a><p>© 2025 Nara Putri. Dibuat dengan rasa ingin tahu.</p><div className="social-links"><a aria-label="Instagram Nara Putri" href="https://instagram.com" rel="noreferrer" target="_blank"><span>ig</span></a><a aria-label="LinkedIn Nara Putri" href="https://linkedin.com" rel="noreferrer" target="_blank"><span>in</span></a><a aria-label="GitHub Nara Putri" href="https://github.com" rel="noreferrer" target="_blank"><Code2 size={17} /></a></div></footer>
     </main>
   )
 }
