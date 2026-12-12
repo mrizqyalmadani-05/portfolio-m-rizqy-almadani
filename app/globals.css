@@ -78,7 +78,7 @@
 .hero-copy .eyebrow { color: rgb(255 255 255 / 75%); }
 .eyebrow-line { display: inline-block; width: 20px; height: 1px; background: currentColor; }
 .hero-copy h1 { margin-top: 32px; font-size: clamp(3.3rem, 8vw, 7rem); font-weight: 550; letter-spacing: -.085em; line-height: .98; }
-.hero-name { white-space: nowrap; }
+.hero-name { white-space: normal; }
 .hero-period { color: #ff9a6e; }
 .hero-description { max-width: 400px; margin-top: 25px; color: rgb(255 255 255 / 78%); font-size: clamp(15px, 1.5vw, 18px); line-height: 1.65; }
 .hero-description span { color: white; font-weight: 600; }

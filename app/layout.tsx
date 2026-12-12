@@ -7,10 +7,9 @@ const geistSans = Geist({ subsets: ['latin'], variable: '--font-geist-sans' })
 const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono' })
 
 export const metadata: Metadata = {
-  title: 'Nara Putri — Desainer Digital Independen',
-  description: 'Portofolio Nara Putri, desainer digital independen yang merancang pengalaman digital dan identitas visual yang berarti.',
+  title: 'M Rizqy Almadani — Software Developer',
+  description: 'Portofolio M Rizqy Almadani, software developer yang membangun aplikasi web, API, dan tools digital yang rapi dan berguna.',
   generator: 'v0.app',
-  icons: { icon: '/icon.svg' },
 }
 
 export const viewport: Viewport = {
