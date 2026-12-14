@@ -62,7 +62,7 @@ type Project = {
 
 const projects: Project[] = [
   {
-    title: 'Converter Image',
+    title: 'Converter Image Free',
     type: 'Tools',
     year: '2026',
     image: '/converter-image.png',
@@ -97,6 +97,24 @@ const projects: Project[] = [
     className: 'project-image-orange',
     description: 'Web AI untuk memesan makanan di warteg secara online.',
     url: `${GITHUB}/warteg-website`,
+  },
+   {
+    title: 'Coming Soon WiFi Guest Share',
+    type: 'App Android',
+    year: '2026',
+    image: '/coming-soon.jpeg',
+    className: 'project-image-orange',
+    description: 'Membuat QR code WiFi dari data yang Anda masukkan. untuk android 9 ke bawah.',
+    url: `${GITHUB}/wifi-guest-share`,
+  },
+  {
+    title: 'snapdoc',
+    type: 'App Android',
+    year: '2026',
+    image: '/coming-soon.jpeg',
+    className: 'project-image-orange',
+    description: 'Pindai dokumen jadi PDF dengan cepat. Gratis, tanpa iklan, tanpa akun.',
+    url: `${GITHUB}/snapdoc`,
   },
 ]
 
