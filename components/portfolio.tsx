@@ -99,10 +99,10 @@ const projects: Project[] = [
     url: `${GITHUB}/warteg-website`,
   },
    {
-    title: 'Coming Soon WiFi Guest Share',
+    title: 'WiFi Guest Share',
     type: 'App Android',
     year: '2026',
-    image: '/coming-soon.jpeg',
+    image: '/Wifi Qr Scanner.jpeg',
     className: 'project-image-orange',
     description: 'Membuat QR code WiFi dari data yang Anda masukkan. untuk android 9 ke bawah.',
     url: `${GITHUB}/wifi-guest-share`,
