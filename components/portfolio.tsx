@@ -155,7 +155,7 @@ export function Portfolio() {
 
       <section className="work-section mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:px-12 lg:py-32" id="karya">
         <div className="section-heading flex flex-col justify-between gap-7 sm:flex-row sm:items-end">
-          <div><p className="eyebrow text-muted-foreground">TAHUN · 2024—2026</p><h2>Karya Maestro<span className="text-primary">.</span></h2></div>
+          <div><p className="eyebrow text-muted-foreground">TAHUN · 2024—2026</p><h2>Karya Pelajar Gabut<span className="text-primary">.</span></h2></div>
           <p className="section-intro">Beberapa proyek yang saya bangun,<br className="hidden sm:block" /> langsung dari repositori GitHub saya.</p>
         </div>
         <div aria-label="Filter kategori karya" className="filter-list" role="group">
