@@ -34,7 +34,8 @@ function LinkedinIcon({ size = 24 }: { size?: number }) {
 }
 
 const GITHUB = 'https://github.com/mrizqyalmadani-05'
-const EMAIL = 'halorizqybelajar8@gmail.com'
+const EMAIL = 'rizqybelajar8@gmail.com'
+
 
 function repoCover(repo: string) {
   return `https://opengraph.githubassets.com/1/mrizqyalmadani-05/${repo}`
@@ -177,12 +178,12 @@ export function Portfolio() {
       <section className="about-section" id="tentang">
         <div className="about-inner mx-auto grid max-w-7xl gap-12 px-5 py-24 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:px-12 lg:py-32">
           <div className="about-label"><p className="eyebrow">TENTANG SAYA</p><span className="about-doodle" aria-hidden="true">m<span>.</span></span></div>
-          <div className="about-content"><h2>Saya percaya semua kesulitan pasti ada kemudahan, jadi jangan pernah ragu dengan dirimu. <em>Perbanyak Aksi</em>.</h2><p>Saya adalah software developer yang senang membangun aplikasi web, API, dan tools kecil yang menyelesaikan masalah nyata. Berangkat dari rasa ingin tahu, saya menggabungkan logika, struktur, dan detail untuk menciptakan produk yang rapi dan andal.</p><div className="skill-list"><span>TypeScript</span><span>React / Next.js</span><span>Laravel</span><span>Python</span><span>REST API</span></div><a className="text-link" href={`mailto:${EMAIL}`}>Lebih banyak cerita tentang saya <ArrowUpRight size={16} /></a></div>
+          <div className="about-content"><h2>Saya percaya semua kesulitan pasti ada kemudahan, jadi jangan pernah ragu dengan dirimu. <em>Perbanyak Aksi</em>.</h2><p>Saya adalah seorang pelajar di bidang pengembangan perangkat lunak yang memiliki ketertarikan besar pada dunia web development. Saat ini, saya aktif mempelajari dan membangun aplikasi web, API, serta tools sederhana yang mampu menyelesaikan masalah nyata. Berangkat dari rasa ingin tahu, saya terus melatih kemampuan dalam menggabungkan logika, struktur, dan ketelitian untuk menciptakan produk digital yang rapi dan andal.</p><div className="skill-list"><span>TypeScript</span><span>React / Next.js</span><span>Laravel</span><span>Python</span><span>REST API</span></div><a className="text-link" href={`mailto:${EMAIL}`}>Lebih banyak cerita tentang saya <ArrowUpRight size={16} /></a></div>
         </div>
       </section>
 
       <section className="contact-section mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:px-12 lg:py-32" id="kontak">
-        <div className="contact-panel"><div className="contact-topline"><span>ADA IDE MENARIK?</span><span>TERBUKA UNTUK KOLABORASI</span></div><h2>Mari bangun sesuatu<br /><span>yang berarti.</span></h2><p>Sedang mencari developer untuk proyek berikutnya? Ceritakan idemu, saya ingin mendengarnya.</p><div className="contact-actions"><a className="contact-cta" href={`mailto:${EMAIL}`}>Mulai percakapan <ArrowUpRight size={18} /></a><button aria-live="polite" className="copy-email" onClick={copyEmail} type="button">{copied ? <Check size={16} /> : <Copy size={16} />}{copied ? 'Email tersalin' : 'Salin email'}</button></div></div>
+        <div className="contact-panel"><div className="contact-topline"><span>ADA IDE MENARIK?</span><span>SIAP BELAJAR & BERKOLABORASI</span></div><h2>Mari bangun sesuatu<br /><span>yang berarti.</span></h2><p>Pelajar yang gemar mengeksplorasi dunia web. Punya ide proyek seru atau ingin belajar dan berkolaborasi bersama? Mari berdiskusi</p><div className="contact-actions"><a className="contact-cta" href={`mailto:${EMAIL}`}>Mulai percakapan <ArrowUpRight size={18} /></a><button aria-live="polite" className="copy-email" onClick={copyEmail} type="button">{copied ? <Check size={16} /> : <Copy size={16} />}{copied ? 'Email tersalin' : 'Salin email'}</button></div></div>
       </section>
 
       <footer className="site-footer mx-auto flex max-w-7xl flex-col gap-5 px-5 py-7 sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-12"><a className="brand-mark flex items-center gap-2" href="#home"><span className="brand-symbol">m.</span><span className="text-sm font-semibold">M Rizqy Almadani</span></a><p>© 2026 M Rizqy Almadani. Dibangun dengan rasa ingin tahu.</p><div className="social-links"><a aria-label="Instagram M Rizqy Almadani" href="https://www.instagram.com/iqy_bruno" rel="noreferrer" target="_blank"><InstagramIcon size={17} /></a><a aria-label="LinkedIn M Rizqy Almadani" href=" https://id.linkedin.com/in/m-rizqy-almadani-12364742b" rel="noreferrer" target="_blank"><LinkedinIcon size={17} /></a><a aria-label="GitHub M Rizqy Almadani" href={GITHUB} rel="noreferrer" target="_blank"><GithubIcon size={17} /></a></div></footer>
