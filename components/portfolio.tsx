@@ -53,6 +53,15 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: 'Converter Image',
+    type: 'Tools',
+    year: '2026',
+    image: '/converter-image.png',
+    className: 'project-image-blue',
+    description: 'Utilitas untuk mengonversi gambar ke berbagai format.',
+    url: `${GITHUB}/Converter-Image`,
+  },
+  {
     title: 'FLARY',
     type: 'Web App',
     year: '2026',
@@ -60,15 +69,7 @@ const projects: Project[] = [
     className: 'project-image-blue',
     description: 'Aplikasi perpustakaan digital untuk mengelola koleksi dan peminjaman buku.',
     url: `${GITHUB}/FLARY`,
-  },
-  {
-    title: 'Self Monitor',
-    type: 'Web App',
-    year: '2026',
-    image: repoCover('self-monitor'),
-    className: 'project-image-lilac',
-    description: 'Aplikasi untuk memantau aktivitas dan kebiasaan harian.',
-    url: `${GITHUB}/self-monitor`,
+
   },
   {
     title: 'PEMINJAMAN ALAT',
@@ -79,23 +80,14 @@ const projects: Project[] = [
     description: 'API backend untuk kebutuhan uji kompetensi.',
     url: `${GITHUB}/01.API-UJIKOM`,
   },
-  {
-    title: 'Converter Image',
-    type: 'Tools',
-    year: '2026',
-    image: '/converter-image.png',
-    className: 'project-image-blue',
-    description: 'Utilitas untuk mengonversi gambar ke berbagai format.',
-    url: `${GITHUB}/Converter-Image`,
-  },
-  {
-    title: '3D Site by Step AI',
+   {
+    title: 'WARTEG PESAN ONLINE',
     type: 'Web App',
     year: '2026',
-    image: repoCover('3d-site-by-step-AI'),
-    className: 'project-image-lilac',
-    description: 'Eksperimen website 3D interaktif yang dibangun bertahap.',
-    url: `${GITHUB}/3d-site-by-step-AI`,
+    image: '/warteg.png',
+    className: 'project-image-orange',
+    description: 'Web AI untuk memesan makanan di warteg secara online.',
+    url: `${GITHUB}/warteg-website`,
   },
 ]
 
