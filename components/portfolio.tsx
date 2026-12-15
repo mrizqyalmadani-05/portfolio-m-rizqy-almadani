@@ -1,9 +1,11 @@
 'use client'
 
 import Image from 'next/image'
+import Link from 'next/link'
 import { useState } from 'react'
 import { ArrowDown, ArrowDownRight, ArrowUpRight, Check, Copy, Menu, X } from 'lucide-react'
 import { ProfileCardFrame } from '@/components/ProfileCardFrame'
+import { GITHUB_PROFILE, projects } from '@/lib/projects'
 
 function GithubIcon({ size = 24 }: { size?: number }) {
   return (
@@ -42,81 +44,8 @@ function LinkedinIcon({ size = 24 }: { size?: number }) {
   )
 }
 
-const GITHUB = 'https://github.com/mrizqyalmadani-05'
+const GITHUB = GITHUB_PROFILE
 const EMAIL = 'rizqybelajar8@gmail.com'
-
-
-function repoCover(repo: string) {
-  return `https://opengraph.githubassets.com/1/mrizqyalmadani-05/${repo}`
-}
-
-type Project = {
-  title: string
-  type: string
-  year: string
-  image: string
-  className: string
-  description: string
-  url: string
-}
-
-const projects: Project[] = [
-  {
-    title: 'Converter Image Free',
-    type: 'Tools',
-    year: '2026',
-    image: '/converter-image.png',
-    className: 'project-image-blue',
-    description: 'Utilitas untuk mengonversi gambar ke berbagai format.',
-    url: `${GITHUB}/Converter-Image`,
-  },
-  {
-    title: 'FLARY',
-    type: 'Web App',
-    year: '2026',
-    image: '/flary.png',
-    className: 'project-image-blue',
-    description: 'Aplikasi perpustakaan digital untuk mengelola koleksi dan peminjaman buku.',
-    url: `${GITHUB}/FLARY`,
-
-  },
-  {
-    title: 'PEMINJAMAN ALAT',
-    type: 'API',
-    year: '2026',
-    image: '/peminjaman-alat.png',
-    className: 'project-image-orange',
-    description: 'API backend untuk kebutuhan uji kompetensi.',
-    url: `${GITHUB}/01.API-UJIKOM`,
-  },
-   {
-    title: 'WARTEG PESAN ONLINE',
-    type: 'Web App',
-    year: '2026',
-    image: '/warteg.png',
-    className: 'project-image-orange',
-    description: 'Web AI untuk memesan makanan di warteg secara online.',
-    url: `${GITHUB}/warteg-website`,
-  },   
-  {
-    title: 'snapdoc',
-    type: 'App Android',
-    year: '2026',
-    image: '/snapdoc.jpeg',
-    className: 'project-image-orange',
-    description: 'Pindai dokumen jadi PDF dengan cepat. Gratis, tanpa iklan, tanpa akun.',
-    url: `${GITHUB}/snapdoc`,
-  },
-  {
-    title: 'WiFi QR Scanner',
-    type: 'App Android',
-    year: '2026',
-    image: '/Wifi Qr Scanner.jpeg',
-    className: 'project-image-orange',
-    description: 'Membuat QR code WiFi dari data yang Anda masukkan. untuk android 9 ke bawah.',
-    url: `${GITHUB}/WiFi-QR-Scanner`,
-  },
-]
 
 const filters = ['Semua karya', ...Array.from(new Set(projects.map((project) => project.type)))]
 const totalLabel = String(projects.length).padStart(2, '0')
@@ -183,12 +112,12 @@ export function Portfolio() {
         <div className="project-grid">
           {visibleProjects.map((project, index) => (
             <article className={`project-card ${index === 0 && visibleProjects.length > 1 ? 'project-featured' : ''}`} key={project.title}>
-              <a aria-label={`Buka repositori ${project.title} di GitHub`} className={`project-image ${project.className}`} href={project.url} rel="noreferrer" target="_blank">
+              <Link aria-label={`Lihat detail karya ${project.title}`} className={`project-image ${project.className}`} href={`/karya/${project.slug}`}>
                 <Image alt={`Sampul repositori ${project.title}`} className="project-photo" fill sizes="(max-width: 720px) 100vw, (max-width: 1100px) 50vw, 60vw" src={project.image} />
                 <span className="project-arrow"><ArrowUpRight size={20} /></span>
                 <span className="project-index">{String(projects.indexOf(project) + 1).padStart(2, '0')} / {totalLabel}</span>
-              </a>
-              <div className="project-meta"><div><h3>{project.title}</h3><p>{project.description}</p></div><div className="project-category"><span>{project.type}</span><span>{project.year}</span></div></div>
+              </Link>
+              <div className="project-meta"><div><h3><Link href={`/karya/${project.slug}`}>{project.title}</Link></h3><p>{project.description}</p></div><div className="project-category"><span>{project.type}</span><span>{project.year}</span></div></div>
             </article>
           ))}
         </div>
