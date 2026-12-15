@@ -240,3 +240,24 @@
   .detail-nav-link { min-width: 0; }
   .detail-nav-link strong { font-size: 1rem; overflow-wrap: anywhere; }
 }
+
+/* Halaman pengalaman PKL */
+.pkl-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 44px; }
+.pkl-stat { border: 1px solid var(--border); border-radius: 18px; background: var(--card); padding: 22px; }
+.pkl-stat strong { display: block; color: var(--primary); font-size: clamp(1.9rem, 3.4vw, 2.7rem); font-weight: 600; letter-spacing: -.05em; line-height: 1; }
+.pkl-stat span { display: block; margin-top: 10px; color: var(--muted-foreground); font-size: 12px; line-height: 1.55; }
+.pkl-challenges { display: grid; gap: 14px; margin-top: 20px; }
+.pkl-challenge { border: 1px solid var(--border); border-radius: 18px; background: var(--card); padding: 24px; }
+.pkl-challenge h3 { font-size: 1.05rem; font-weight: 650; letter-spacing: -.03em; }
+.pkl-challenge p { margin-top: 12px; color: #596579; font-size: 14px; line-height: 1.75; }
+.pkl-challenge p strong { color: var(--foreground); }
+.pkl-tools-label { margin-top: 26px; }
+
+@media (max-width: 860px) {
+  .pkl-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 480px) {
+  .pkl-stat { padding: 18px; }
+  .pkl-challenge { padding: 20px; }
+}
