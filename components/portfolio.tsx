@@ -74,6 +74,7 @@ export function Portfolio() {
         </a>
         <nav aria-label="Navigasi utama" className={`${menuOpen ? 'nav-open' : ''} site-nav`}>
           <a onClick={() => setMenuOpen(false)} href="#karya">Karya</a>
+          <Link onClick={() => setMenuOpen(false)} href="/pengalaman-pkl">Pengalaman PKL</Link>
           <a onClick={() => setMenuOpen(false)} href="#tentang">Tentang</a>
           <a onClick={() => setMenuOpen(false)} href="#kontak">Kontak</a>
           <a className="nav-availability" onClick={() => setMenuOpen(false)} href="#kontak"><span className="availability-dot" /> Tersedia untuk proyek</a>
@@ -138,7 +139,10 @@ export function Portfolio() {
                 <p className="skill-label">Tech Stack</p>
                 <div className="skill-list"><span>TypeScript</span><span>React / Next.js</span><span>Laravel</span><span>Python</span><span>REST API</span></div>
               </div>
-              <a className="text-link" href={`mailto:${EMAIL}`}>Lebih banyak cerita tentang saya <ArrowUpRight size={16} /></a>
+              <div className="flex flex-wrap items-center gap-x-7">
+                <Link className="text-link" href="/pengalaman-pkl">Pengalaman PKL <ArrowUpRight size={16} /></Link>
+                <a className="text-link" href={`mailto:${EMAIL}`}>Lebih banyak cerita tentang saya <ArrowUpRight size={16} /></a>
+              </div>
             </div>
           </div>
         </div>
