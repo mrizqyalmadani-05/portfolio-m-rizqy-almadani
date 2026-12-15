@@ -97,16 +97,7 @@ const projects: Project[] = [
     className: 'project-image-orange',
     description: 'Web AI untuk memesan makanan di warteg secara online.',
     url: `${GITHUB}/warteg-website`,
-  },
-   {
-    title: 'WiFi QR Scanner',
-    type: 'App Android',
-    year: '2026',
-    image: '/Wifi Qr Scanner.jpeg',
-    className: 'project-image-orange',
-    description: 'Membuat QR code WiFi dari data yang Anda masukkan. untuk android 9 ke bawah.',
-    url: `${GITHUB}/WiFi-QR-Scanner`,
-  },
+  },   
   {
     title: 'snapdoc',
     type: 'App Android',
@@ -115,6 +106,15 @@ const projects: Project[] = [
     className: 'project-image-orange',
     description: 'Pindai dokumen jadi PDF dengan cepat. Gratis, tanpa iklan, tanpa akun.',
     url: `${GITHUB}/snapdoc`,
+  },
+  {
+    title: 'WiFi QR Scanner',
+    type: 'App Android',
+    year: '2026',
+    image: '/Wifi Qr Scanner.jpeg',
+    className: 'project-image-orange',
+    description: 'Membuat QR code WiFi dari data yang Anda masukkan. untuk android 9 ke bawah.',
+    url: `${GITHUB}/WiFi-QR-Scanner`,
   },
 ]
 
