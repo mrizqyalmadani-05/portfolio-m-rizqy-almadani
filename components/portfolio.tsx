@@ -141,7 +141,7 @@ export function Portfolio() {
               </div>
               <div className="flex flex-wrap items-center gap-x-7">
                 <Link className="text-link" href="/pengalaman-pkl">Pengalaman PKL <ArrowUpRight size={16} /></Link>
-                <a className="text-link" href={`mailto:${EMAIL}`}>Lebih banyak cerita tentang saya <ArrowUpRight size={16} /></a>
+                <Link className="text-link" href="/tentang-saya">Lebih banyak cerita tentang saya <ArrowUpRight size={16} /></Link>
               </div>
             </div>
           </div>
