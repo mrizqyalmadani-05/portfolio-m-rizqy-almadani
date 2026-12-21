@@ -171,7 +171,7 @@ export const projects: Project[] = [
     title: 'Form Library Next.js',
     type: 'Library',
     year: '2026',
-    image: '/form-library-nextjs.png',
+    image: '/form-library-nextjs.svg',
     className: 'project-image-blue',
     description: 'Membuat formulir pendaftaran dua bahasa dengan bagian dan pertanyaan yang bisa diatur sendiri.',
     repo: 'form-library-nextjs',
