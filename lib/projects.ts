@@ -166,6 +166,30 @@ export const projects: Project[] = [
     ],
     techStack: ['Kotlin', 'Jetpack Compose', 'Android WiFi API'],
   },
+  {
+    slug: 'form-library-nextjs',
+    title: 'Form Library Next.js',
+    type: 'Library',
+    year: '2026',
+    image: '/form-library-nextjs.svg',
+    className: 'project-image-blue',
+    description: 'Membuat formulir pendaftaran dua bahasa dengan bagian dan pertanyaan yang bisa diatur sendiri.',
+    repo: 'form-library-nextjs',
+    language: 'TypeScript',
+    status: 'Prototipe web',
+    overview:
+      'Aplikasi web untuk menyusun formulir pendaftaran dalam bahasa Inggris dan Indonesia. Formulir dibagi menjadi beberapa bagian, lalu tiap bagian bisa diisi pertanyaan dengan tipe yang berbeda. Sebelum dibagikan, hasilnya bisa dilihat dulu seperti tampilan yang akan diisi peserta. Formulir yang dibuat masih tersimpan di browser dan belum terhubung ke server, jadi jawaban peserta belum tersimpan permanen.',
+    features: [
+      'Bagian formulir bisa ditambah, dihapus, dan diubah urutannya',
+      'Judul, keterangan, dan pertanyaan tersedia dalam bahasa Inggris dan Indonesia',
+      'Enam tipe pertanyaan: teks singkat, teks panjang, satu pilihan, banyak pilihan, dropdown, dan unggah file',
+      'Pertanyaan bisa ditandai wajib diisi',
+      'Pilihan jawaban bisa ditambah dan diubah dalam dua bahasa',
+      'Pratinjau formulir seperti yang dilihat peserta, lengkap dengan pemeriksaan isian wajib',
+      'Formulir tersimpan otomatis di browser',
+    ],
+    techStack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
+  },
 ]
 
 export function getProject(slug: string) {

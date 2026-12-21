@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 }
 
 const highlights = [
-  { value: '6', label: 'Karya yang sudah dibuat dan ditampilkan' },
+  { value: '7', label: 'Karya yang sudah dibuat dan ditampilkan' },
   { value: 'Web & Android', label: 'Dua bidang yang paling sering saya kerjakan' },
   { value: 'Frontend Developer', label: 'Peran saya saat PKL' },
   { value: 'Perbanyak Aksi', label: 'Prinsip yang saya pegang saat belajar' },
