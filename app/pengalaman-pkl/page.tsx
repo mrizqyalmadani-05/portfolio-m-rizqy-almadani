@@ -77,6 +77,16 @@ export default function PengalamanPklPage() {
           ))}
         </div>
 
+        <div className="pkl-diary-cta">
+          <div>
+            <h2>Diary harian selama PKL</h2>
+            <p>Catatan keseharian dan perkembangan saya selama PKL, dari yang terbaru.</p>
+          </div>
+          <Link className="detail-cta" href="/diary-pkl">
+            Lihat Diary PKL <ArrowUpRight size={16} />
+          </Link>
+        </div>
+
         <div className="detail-layout">
           <div className="detail-main">
             <h2>Cerita singkatnya</h2>

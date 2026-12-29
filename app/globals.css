@@ -261,3 +261,23 @@
   .pkl-stat { padding: 18px; }
   .pkl-challenge { padding: 20px; }
 }
+
+/* Halaman diary PKL */
+.diary-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.diary-chips span { border: 1px solid var(--border); border-radius: 999px; background: var(--card); color: var(--muted-foreground); font-size: 11px; padding: 6px 11px; }
+.diary-timeline { display: grid; gap: 14px; max-width: 760px; margin-top: 36px; border-left: 2px solid var(--border); padding-left: 22px; margin-left: 6px; }
+.diary-entry { position: relative; border: 1px solid var(--border); border-radius: 18px; background: var(--card); padding: 22px 24px; }
+.diary-entry::before { content: ""; position: absolute; left: -30px; top: 26px; width: 12px; height: 12px; border-radius: 50%; background: var(--primary); border: 2px solid var(--background); }
+.diary-entry h2 { color: var(--primary); font-size: 13px; font-weight: 700; letter-spacing: -.01em; }
+.diary-entry ul { display: grid; gap: 6px; margin-top: 12px; padding-left: 18px; list-style: disc; color: #3d4a61; font-size: 14px; line-height: 1.65; }
+.diary-next { border: 1px dashed var(--border); border-radius: 18px; color: var(--muted-foreground); font-size: 12px; line-height: 1.6; padding: 16px 20px; }
+.diary-back { margin-top: 36px; }
+.pkl-diary-cta { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-top: 14px; border: 1px solid var(--border); border-radius: 18px; background: var(--card); padding: 22px; }
+.pkl-diary-cta h2 { font-size: 1.05rem; font-weight: 650; letter-spacing: -.03em; }
+.pkl-diary-cta p { margin-top: 6px; color: var(--muted-foreground); font-size: 13px; line-height: 1.6; max-width: 560px; }
+.pkl-diary-cta .detail-cta { flex-shrink: 0; }
+@media (max-width: 480px) {
+  .diary-entry { padding: 18px; }
+  .diary-timeline { padding-left: 16px; }
+  .diary-entry::before { left: -24px; }
+}
