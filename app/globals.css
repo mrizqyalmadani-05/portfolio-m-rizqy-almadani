@@ -281,3 +281,35 @@
   .diary-timeline { padding-left: 16px; }
   .diary-entry::before { left: -24px; }
 }
+
+/* Ringkasan PKL: kartu proyek */
+.pkl-projects { display: grid; gap: 14px; margin-top: 20px; }
+.pkl-project { display: grid; gap: 6px; border: 1px solid var(--border); border-radius: 18px; background: var(--card); padding: 22px 24px; transition: border-color 180ms ease, transform 180ms ease; }
+.pkl-project:hover { border-color: var(--primary); transform: translateY(-2px); }
+.pkl-project-period { color: var(--primary); font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.pkl-project strong { font-size: 1.15rem; font-weight: 650; letter-spacing: -.03em; }
+.pkl-project-summary { color: #596579; font-size: 14px; line-height: 1.65; }
+.pkl-project-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; color: var(--primary); font-size: 13px; font-weight: 650; }
+
+/* Halaman laporan pekerjaan PKL */
+.report-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+.report-tabs a { border: 1px solid var(--border); border-radius: 999px; background: var(--card); font-size: 12px; font-weight: 650; padding: 8px 14px; transition: border-color 180ms ease, color 180ms ease; }
+.report-tabs a:hover { border-color: var(--primary); color: var(--primary); }
+.report-list { display: grid; gap: 28px; margin-top: 36px; }
+.report-card { border: 1px solid var(--border); border-radius: 22px; background: var(--card); padding: clamp(24px, 4vw, 44px); scroll-margin-top: 24px; }
+.report-period { color: var(--primary); font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.report-card h2 { margin-top: 10px; font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 600; letter-spacing: -.05em; line-height: 1.05; }
+.report-summary { max-width: 680px; margin-top: 12px; color: var(--muted-foreground); font-size: 15px; line-height: 1.7; }
+.report-card h3 { margin-top: 34px; color: var(--primary); font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.report-card > p { max-width: 760px; margin-top: 12px; color: #3d4a61; font-size: 14px; line-height: 1.75; }
+.report-card .skill-list { margin-top: 14px; }
+.report-steps { display: grid; gap: 14px; margin-top: 16px; }
+.report-step { border: 1px solid var(--border); border-radius: 16px; padding: 20px 22px; }
+.report-step-period { color: var(--primary); font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.report-step h4 { margin-top: 6px; font-size: 1.02rem; font-weight: 650; letter-spacing: -.03em; }
+.report-step ul, .report-plain-list { display: grid; gap: 7px; margin-top: 12px; padding-left: 18px; list-style: disc; color: #3d4a61; font-size: 14px; line-height: 1.7; }
+.report-plain-list { max-width: 760px; }
+.report-result { margin-top: 34px; border-radius: 16px; background: var(--background); padding: 22px; }
+.report-result h3 { margin-top: 0; }
+.report-result p { max-width: 760px; margin-top: 10px; color: #3d4a61; font-size: 14px; line-height: 1.75; }
+.report-footer-links { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-top: 40px; }
