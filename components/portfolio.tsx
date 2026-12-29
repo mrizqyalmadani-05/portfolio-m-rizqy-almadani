@@ -3,7 +3,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { useState } from 'react'
-import { ArrowDown, ArrowDownRight, ArrowUpRight, Check, Copy, Menu, X } from 'lucide-react'
+import { ArrowDown, ArrowDownRight, ArrowUpRight, Menu, X } from 'lucide-react'
 import { ProfileCardFrame } from '@/components/ProfileCardFrame'
 import { GITHUB_PROFILE, projects } from '@/lib/projects'
 
@@ -45,7 +45,6 @@ function LinkedinIcon({ size = 24 }: { size?: number }) {
 }
 
 const GITHUB = GITHUB_PROFILE
-const EMAIL = 'rizqybelajar8@gmail.com'
 
 const filters = ['Semua karya', ...Array.from(new Set(projects.map((project) => project.type)))]
 const totalLabel = String(projects.length).padStart(2, '0')
@@ -53,18 +52,8 @@ const totalLabel = String(projects.length).padStart(2, '0')
 export function Portfolio() {
   const [activeFilter, setActiveFilter] = useState('Semua karya')
   const [menuOpen, setMenuOpen] = useState(false)
-  const [copied, setCopied] = useState(false)
   const visibleProjects = activeFilter === 'Semua karya' ? projects : projects.filter((project) => project.type === activeFilter)
 
-  async function copyEmail() {
-    try {
-      await navigator.clipboard.writeText(EMAIL)
-      setCopied(true)
-      window.setTimeout(() => setCopied(false), 1800)
-    } catch {
-      window.location.href = `mailto:${EMAIL}`
-    }
-  }
 
   return (
     <main className="min-h-screen overflow-hidden">
@@ -76,8 +65,6 @@ export function Portfolio() {
           <a onClick={() => setMenuOpen(false)} href="#karya">Karya</a>
           <Link onClick={() => setMenuOpen(false)} href="/pengalaman-pkl">Pengalaman PKL</Link>
           <a onClick={() => setMenuOpen(false)} href="#tentang">Tentang</a>
-          <a onClick={() => setMenuOpen(false)} href="#kontak">Kontak</a>
-          <a className="nav-availability" onClick={() => setMenuOpen(false)} href="#kontak"><span className="availability-dot" /> Tersedia untuk proyek</a>
         </nav>
         <button aria-label={menuOpen ? 'Tutup menu' : 'Buka menu'} aria-expanded={menuOpen} className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} type="button">
           {menuOpen ? <X size={20} /> : <Menu size={20} />}
@@ -148,9 +135,6 @@ export function Portfolio() {
         </div>
       </section>
 
-      <section className="contact-section mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:px-12 lg:py-32" id="kontak">
-        <div className="contact-panel"><div className="contact-topline"><span>ADA IDE MENARIK?</span><span>SIAP BELAJAR & BERKREASI</span></div><h2>Mari bangun sesuatu<br /><span>yang berarti.</span></h2><p>Pelajar yang gemar mengeksplorasi dunia web. Punya ide proyek seru atau ingin belajar dan berkolaborasi bersama? Mari berdiskusi</p><div className="contact-actions"><a className="contact-cta" href={`mailto:${EMAIL}`}>Mulai percakapan <ArrowUpRight size={18} /></a><button aria-live="polite" className="copy-email" onClick={copyEmail} type="button">{copied ? <Check size={16} /> : <Copy size={16} />}{copied ? 'Email tersalin' : 'Salin email'}</button></div></div>
-      </section>
 
       <footer className="site-footer mx-auto flex max-w-7xl flex-col gap-5 px-5 py-7 sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-12"><a className="brand-mark flex items-center gap-2" href="#home"><span className="brand-symbol">m.</span><span className="text-sm font-semibold">M Rizqy Almadani</span></a><p>© 2026 M Rizqy Almadani. Dibangun dengan rasa ingin tahu.</p><div className="social-links"><a aria-label="Instagram M Rizqy Almadani" href="https://www.instagram.com/iqy_bruno" rel="noreferrer" target="_blank"><InstagramIcon size={17} /></a><a aria-label="Threads M Rizqy Almadani" href="https://www.threads.com/@iqy_bruno" rel="noreferrer" target="_blank"><ThreadsIcon size={17} /></a><a aria-label="LinkedIn M Rizqy Almadani" href=" https://id.linkedin.com/in/m-rizqy-almadani-12364742b" rel="noreferrer" target="_blank"><LinkedinIcon size={17} /></a><a aria-label="GitHub M Rizqy Almadani" href={GITHUB} rel="noreferrer" target="_blank"><GithubIcon size={17} /></a></div></footer>
     </main>

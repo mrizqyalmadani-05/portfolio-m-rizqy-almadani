@@ -125,7 +125,7 @@ test('bagian Tentang Saya menampilkan bingkai foto profil Opsi A di grid About',
   assert.match(about, /alt="Foto Profil M Rizqy Almadani"/)
   assert.match(about, /rizqy-profile/)
   assert.match(about, /BANDUNG, ID/)
-  assert.match(about, /AVAILABLE/)
+  assert.match(about, /FRONTEND DEVELOPER/)
   assert.match(about, /Tech Stack/)
 
   const contentStart = about.indexOf('about-content')
