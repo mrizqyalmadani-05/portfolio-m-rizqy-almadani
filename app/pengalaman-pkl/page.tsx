@@ -1,50 +1,24 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ArrowLeft, ArrowUpRight, Check } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight } from 'lucide-react'
+import { laporanPekerjaan } from '@/lib/pekerjaan-pkl'
 
 export const metadata: Metadata = {
   title: 'Pengalaman PKL — M Rizqy Almadani',
   description:
-    'Pengalaman PKL sebagai Frontend Developer mengerjakan landing page MDA Partner: membuat halaman website dan tampilan HP yang rapi dan nyaman dibuka.',
+    'Ringkasan pengalaman PKL sebagai Frontend Developer sejak 16 November 2026: landing page MDA Partner, website duluin.com, dan TrulyHealing.',
 }
 
 const highlights = [
-  { value: '5', label: 'Halaman website dibuat dan dirapikan' },
+  { value: 'Nov 2026–sekarang', label: 'PKL masih berjalan sejak 16 November 2026' },
+  { value: '3 proyek', label: 'MDA Partner, duluin.com, dan TrulyHealing' },
+  { value: '26 diary', label: 'Catatan harian tercatat selama PKL' },
   { value: 'Mobile & desktop', label: 'Tampilan rapi di semua ukuran layar' },
-  { value: '19–30 Nov 2026', label: 'Periode pengerjaan' },
-  { value: '3', label: 'Masalah tampilan besar yang berhasil diperbaiki' },
 ]
 
-const responsibilities = [
-  'Membuat halaman Beranda, Produk/Layanan, Karir, Blog, dan Tentang Kami untuk website MDA Partner.',
-  'Menyesuaikan tampilan website di HP mengikuti desain dari Figma, supaya rapi dan mudah dibaca di layar kecil.',
-  'Membuat formulir lamaran kerja di halaman Karir, lengkap dengan pemeriksaan isian agar tidak ada data yang kosong atau salah format.',
-  'Membuat menu kategori layanan yang membuka dan menutup mengikuti gerakan scroll, sehingga pengunjung mudah berpindah kategori.',
-  'Merapikan bagian-bagian website yang dipakai berulang kali, supaya tampilannya sama di semua halaman dan lebih mudah dirawat.',
-  'Memeriksa tampilan di beberapa ukuran layar dan memperbaiki bagian yang bertabrakan atau terpotong.',
-]
+const techStack = ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Laravel', 'Prisma & MySQL']
 
-const challenges = [
-  {
-    title: 'Tampilan bertabrakan di layar HP',
-    story:
-      'Di layar HP yang pendek, judul dan isi kartu tertutup menu atas dan tombol WhatsApp yang melayang. Saya mengatur ulang posisi dan jaraknya, lalu memeriksanya lagi setelah semua gambar dan huruf selesai dimuat. Hasilnya, isi kartu tidak tertutup lagi dan tetap enak dibaca.',
-  },
-  {
-    title: 'Menu kategori bergerak tidak stabil',
-    story:
-      'Menu kategori layanan sempat bergetar dan melompat-lompat saat halaman digeser. Saya membuat aturannya lebih tenang, jadi menu hanya berpindah saat memang sudah waktunya. Setelah itu gerakannya halus dan tidak membingungkan pengunjung.',
-  },
-  {
-    title: 'Animasi berjalan terus-menerus',
-    story:
-      'Beberapa animasi tetap berjalan meski tidak terlihat di layar, dan belum menghormati pengaturan pengguna yang tidak suka banyak gerakan. Saya membuatnya berhenti saat tidak terlihat, dan mengikuti pengaturan pengguna. Website jadi terasa lebih ringan dan nyaman.',
-  },
-]
-
-const techStack = ['Next.js', 'React', 'TypeScript', 'Tailwind CSS']
-
-const tools = ['Figma', 'Git & GitHub', 'VS Code']
+const tools = ['Figma', 'Git & GitHub', 'VS Code', 'Docker']
 
 export default function PengalamanPklPage() {
   return (
@@ -63,9 +37,9 @@ export default function PengalamanPklPage() {
         <p className="eyebrow text-muted-foreground">PENGALAMAN PKL · FRONTEND DEVELOPER · 2026</p>
         <h1 className="detail-title">Pengalaman PKL<span className="text-primary">.</span></h1>
         <p className="detail-lead">
-          Selama PKL sebagai Frontend Developer, saya mengerjakan landing page
-          <strong>MDA Partner</strong> pada 19–30 November 2026 dan memastikan tampilannya rapi
-          serta nyaman dibuka, terutama dari HP.
+          Saya menjalani PKL sebagai Frontend Developer di <strong>PT Duluin</strong> sejak
+          16 November 2026. Di halaman ini ringkasannya saja: proyek yang saya kerjakan dan
+          keahlian yang saya pakai. Detail pekerjaannya ada di halaman laporan per proyek.
         </p>
 
         <div className="pkl-stats">
@@ -77,50 +51,38 @@ export default function PengalamanPklPage() {
           ))}
         </div>
 
-        <div className="pkl-diary-cta">
-          <div>
-            <h2>Diary harian selama PKL</h2>
-            <p>Catatan keseharian dan perkembangan saya selama PKL, dari yang terbaru.</p>
-          </div>
-          <Link className="detail-cta" href="/diary-pkl">
-            Lihat Diary PKL <ArrowUpRight size={16} />
-          </Link>
-        </div>
-
         <div className="detail-layout">
           <div className="detail-main">
             <h2>Cerita singkatnya</h2>
             <p>
-              Selama PKL, saya ikut mengembangkan website MDA Partner. Website ini dipakai untuk
-              memperkenalkan perusahaan, layanannya, lowongan kerja, dan artikel blog.
+              PKL saya mulai dengan mengenal produk-produk PT Duluin, lalu mengerjakan landing
+              page MDA Partner: halaman Beranda, Produk/Layanan, Karir, Blog, dan Tentang Kami,
+              terutama tampilan HP-nya mengikuti desain Figma.
             </p>
             <p>
-              Saya bekerja dari desain yang sudah dibuat di Figma, lalu mengubahnya menjadi halaman
-              website yang bisa dibuka pengunjung. Bagian yang paling banyak saya kerjakan adalah
-              tampilan di HP, karena di layar kecil semua isi harus tetap rapi dan mudah dibaca.
+              Setelah itu saya ikut mengembangkan website duluin.com: memindahkan endpoint dari
+              Laravel ke Next.js, membuat dashboard admin, sampai form pendaftaran dinamis
+              DuluInnovation yang bisa disusun admin untuk tiap program. Di sela itu saya juga
+              menyiapkan proyek TrulyHealing dan halaman berandanya.
             </p>
             <p>
-              Dari pengalaman ini saya belajar bekerja dengan kode yang sudah ada, mengikuti desain
-              dengan teliti, dan mencari penyebab masalah tampilan sampai benar-benar ketemu.
+              Dari pengalaman ini saya belajar bekerja dengan kode yang sudah ada, mengikuti
+              desain dengan teliti, dan mencari penyebab masalah sampai benar-benar ketemu.
             </p>
 
-            <h2>Yang saya kerjakan</h2>
-            <ul className="detail-features">
-              {responsibilities.map((item) => (
-                <li key={item}>
-                  <span className="detail-check"><Check size={14} /></span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-
-            <h2>Tantangan yang saya hadapi</h2>
-            <div className="pkl-challenges">
-              {challenges.map((challenge) => (
-                <section className="pkl-challenge" key={challenge.title}>
-                  <h3>{challenge.title}</h3>
-                  <p>{challenge.story}</p>
-                </section>
+            <h2>Proyek yang saya kerjakan</h2>
+            <div className="pkl-projects">
+              {laporanPekerjaan.map((laporan) => (
+                <Link className="pkl-project" href={`/pekerjaan-pkl#${laporan.id}`} key={laporan.id}>
+                  <span className="pkl-project-period">
+                    {laporan.periode} · {laporan.status}
+                  </span>
+                  <strong>{laporan.proyek}</strong>
+                  <span className="pkl-project-summary">{laporan.ringkasan}</span>
+                  <span className="pkl-project-link">
+                    Lihat laporan pekerjaannya <ArrowUpRight size={14} />
+                  </span>
+                </Link>
               ))}
             </div>
           </div>
@@ -128,9 +90,9 @@ export default function PengalamanPklPage() {
           <aside className="detail-aside">
             <dl className="detail-facts">
               <div><dt>Peran</dt><dd>Frontend Developer (PKL)</dd></div>
-              <div><dt>Proyek</dt><dd>Landing Page MDA Partner</dd></div>
-              <div><dt>Periode pengerjaan</dt><dd>19–30 November 2026</dd></div>
-              <div><dt>Fokus kerja</dt><dd>Halaman website &amp; tampilan HP</dd></div>
+              <div><dt>Tempat PKL</dt><dd>PT Duluin</dd></div>
+              <div><dt>Mulai</dt><dd>16 November 2026</dd></div>
+              <div><dt>Status</dt><dd>Masih berjalan</dd></div>
             </dl>
 
             <p className="skill-label">Teknologi yang dipakai</p>
@@ -144,8 +106,11 @@ export default function PengalamanPklPage() {
             </div>
 
             <div className="detail-actions">
-              <Link className="detail-cta detail-cta-secondary" href="/#karya">
-                Lihat karya saya <ArrowUpRight size={16} />
+              <Link className="detail-cta" href="/pekerjaan-pkl">
+                Lihat detail pekerjaan <ArrowUpRight size={16} />
+              </Link>
+              <Link className="detail-cta detail-cta-secondary" href="/diary-pkl">
+                Lihat Diary PKL <ArrowUpRight size={16} />
               </Link>
             </div>
           </aside>
